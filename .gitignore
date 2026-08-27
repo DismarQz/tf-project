@@ -1,0 +1,12 @@
+# Secretos — nunca a git
+.env
+
+# Terraform estado y caché
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate.*
+
+# macOS
+.DS_Store
